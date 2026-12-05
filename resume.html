@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | [Your Full Name] — Computer Science Engineering Student</title>
+  <meta name="description" content="Structured academic and technical resume for a Computer Science Engineering student, formatted for screen and PDF printing.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">YN</span>
+        <span>[Your Full Name]</span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="container">
+      <!-- Page Action Bar (hidden when printing) -->
+      <div class="page-header no-print">
+        <div>
+          <h1>Curriculum Vitae / Resume</h1>
+          <p>Replace bracketed placeholders with your verified academic and project details.</p>
+        </div>
+        <div class="btn-group">
+          <button type="button" class="btn btn-primary js-print-btn">Print / Download PDF</button>
+          <a href="biodata.html" class="btn btn-secondary">View Bio-data</a>
+        </div>
+      </div>
+
+      <!-- Printable Resume Sheet -->
+      <article class="resume-sheet" aria-label="Resume document">
+        <header class="resume-top">
+          <p class="resume-name"><span class="placeholder">[Your Full Name]</span></p>
+          <p class="muted">
+            <span class="placeholder">[B.Tech / B.E. Computer Science Engineering Student]</span> &middot;
+            <span class="placeholder">[Target Role, e.g., Software Engineering Intern]</span>
+          </p>
+          <ul class="resume-contact-row" aria-label="Resume contact summary">
+            <li>Email: <span class="placeholder">[your.email@example.com]</span></li>
+            <li>Phone: <span class="placeholder">[+91-00000-00000]</span></li>
+            <li>Location: <span class="placeholder">[City, State]</span></li>
+            <li>GitHub: <span class="placeholder">[github.com/your-username]</span></li>
+            <li>LinkedIn: <span class="placeholder">[linkedin.com/in/your-profile]</span></li>
+          </ul>
+        </header>
+
+        <!-- 1. Professional Summary / Career Objective -->
+        <section class="resume-section" aria-labelledby="summary-heading">
+          <h2 id="summary-heading">Professional Summary / Career Objective</h2>
+          <p>
+            <span class="placeholder">[Write 2–4 concise lines summarizing your Computer Science Engineering background, strongest technical areas, and the internship or entry-level engineering role you are targeting.]</span>
+          </p>
+        </section>
+
+        <div class="resume-columns">
+          <!-- Left Primary Column: Projects, Internships, Achievements -->
+          <div>
+            <!-- 5. Projects -->
+            <section class="resume-section" aria-labelledby="projects-heading">
+              <h2 id="projects-heading">Projects</h2>
+
+              <article class="entry-item">
+                <div class="entry-header">
+                  <h3><span class="placeholder">[Project 1 Title]</span></h3>
+                  <span class="entry-meta"><span class="placeholder">[Month YYYY – Month YYYY]</span></span>
+                </div>
+                <p class="entry-meta">Tech Stack: <span class="placeholder">[Technologies Used, e.g., HTML5, CSS3, JavaScript]</span></p>
+                <ul class="entry-list">
+                  <li><span class="placeholder">[Describe what problem the project solves and what you built.]</span></li>
+                  <li><span class="placeholder">[Mention a concrete technical implementation detail or measurable outcome.]</span></li>
+                </ul>
+                <button type="button" class="toggle-details-btn" aria-expanded="false" aria-controls="proj-1-details">Show project details</button>
+                <div id="proj-1-details" class="project-details" hidden>
+                  <p><strong>Your Role &amp; Architecture Notes:</strong> <span class="placeholder">[Add architecture summary, repository link, or live demo URL.]</span></p>
+                </div>
+              </article>
+
+              <article class="entry-item">
+                <div class="entry-header">
+                  <h3><span class="placeholder">[Project 2 Title]</span></h3>
+                  <span class="entry-meta"><span class="placeholder">[Month YYYY – Month YYYY]</span></span>
+                </div>
+                <p class="entry-meta">Tech Stack: <span class="placeholder">[Technologies Used]</span></p>
+                <ul class="entry-list">
+                  <li><span class="placeholder">[Describe the project scope and your individual contribution.]</span></li>
+                  <li><span class="placeholder">[Mention testing, performance, or usability highlights.]</span></li>
+                </ul>
+                <button type="button" class="toggle-details-btn" aria-expanded="false" aria-controls="proj-2-details">Show project details</button>
+                <div id="proj-2-details" class="project-details" hidden>
+                  <p><strong>Your Role &amp; Architecture Notes:</strong> <span class="placeholder">[Add key lessons learned, repository link, or live demo URL.]</span></p>
+                </div>
+              </article>
+            </section>
+
+            <!-- 6. Internships / Experience -->
+            <section class="resume-section" aria-labelledby="experience-heading">
+              <h2 id="experience-heading">Internships / Experience</h2>
+
+              <article class="entry-item">
+                <div class="entry-header">
+                  <h3><span class="placeholder">[Internship / Role Title or Academic Lab Experience]</span></h3>
+                  <span class="entry-meta"><time datetime="2026"><span class="placeholder">[Start Date – End Date]</span></time></span>
+                </div>
+                <p class="entry-meta"><span class="placeholder">[Organization / Company Name, Location or Remote]</span></p>
+                <ul class="entry-list">
+                  <li><span class="placeholder">[Summarize responsibilities, tools used, and contributions. If you have no prior internship yet, replace this section with relevant college club, hackathon, or lab roles.]</span></li>
+                  <li><span class="placeholder">[Add a second bullet point highlighting collaboration or results.]</span></li>
+                </ul>
+              </article>
+            </section>
+
+            <!-- 8. Achievements -->
+            <section class="resume-section" aria-labelledby="achievements-heading">
+              <h2 id="achievements-heading">Achievements</h2>
+              <ul class="entry-list">
+                <li><span class="placeholder">[Achievement 1: e.g., Hackathon placement, scholarship, or academic rank with year]</span></li>
+                <li><span class="placeholder">[Achievement 2: e.g., Coding contest rank, publication, or departmental merit]</span></li>
+                <li><span class="placeholder">[Achievement 3: e.g., Leadership or technical event organization role]</span></li>
+              </ul>
+            </section>
+          </div>
+
+          <!-- Right Secondary Column: Education, Skills, Languages, Certifications, Contact -->
+          <div>
+            <!-- 2. Education -->
+            <section class="resume-section" aria-labelledby="education-heading">
+              <h2 id="education-heading">Education</h2>
+
+              <article class="entry-item">
+                <h3><span class="placeholder">[B.Tech / B.E. in Computer Science Engineering]</span></h3>
+                <p class="entry-meta"><span class="placeholder">[Your University / College Name]</span></p>
+                <p class="entry-meta"><span class="placeholder">[20XX – 20XX]</span> &middot; <span class="placeholder">[CGPA: X.XX / 10]</span></p>
+              </article>
+
+              <article class="entry-item">
+                <h3><span class="placeholder">[Class XII / Senior Secondary]</span></h3>
+                <p class="entry-meta"><span class="placeholder">[School Name &amp; Board]</span></p>
+                <p class="entry-meta"><span class="placeholder">[Year]</span> &middot; <span class="placeholder">[Percentage: XX%]</span></p>
+              </article>
+            </section>
+
+            <!-- 3 & 4. Technical Skills & Programming Languages (Filterable with jQuery) -->
+            <section class="resume-section" aria-labelledby="skills-heading">
+              <h2 id="skills-heading">Technical Skills &amp; Programming Languages</h2>
+
+              <div class="filter-bar" role="group" aria-label="Filter skills by category">
+                <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="filter-btn" data-filter="languages" aria-pressed="false">Languages</button>
+                <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web &amp; Tools</button>
+                <button type="button" class="filter-btn" data-filter="core" aria-pressed="false">Core CS</button>
+              </div>
+              <p id="skills-status" class="sr-only" aria-live="polite"></p>
+
+              <div class="skill-group" data-category="languages">
+                <h3 class="skill-group-title">Programming Languages</h3>
+                <ul class="tag-list">
+                  <li class="tag"><span class="placeholder">[Language 1, e.g., C / C++]</span></li>
+                  <li class="tag"><span class="placeholder">[Language 2, e.g., Python]</span></li>
+                  <li class="tag"><span class="placeholder">[Language 3, e.g., Java]</span></li>
+                  <li class="tag"><span class="placeholder">[Language 4, e.g., JavaScript]</span></li>
+                </ul>
+              </div>
+
+              <div class="skill-group" data-category="web">
+                <h3 class="skill-group-title">Technical Skills (Web, Databases &amp; Tools)</h3>
+                <ul class="tag-list">
+                  <li class="tag"><span class="placeholder">[HTML5 &amp; CSS3]</span></li>
+                  <li class="tag"><span class="placeholder">[jQuery]</span></li>
+                  <li class="tag"><span class="placeholder">[Git &amp; GitHub]</span></li>
+                  <li class="tag"><span class="placeholder">[SQL / Database Tool]</span></li>
+                </ul>
+              </div>
+
+              <div class="skill-group" data-category="core">
+                <h3 class="skill-group-title">Core Computer Science</h3>
+                <ul class="tag-list">
+                  <li class="tag"><span class="placeholder">[Data Structures &amp; Algorithms]</span></li>
+                  <li class="tag"><span class="placeholder">[Object-Oriented Programming]</span></li>
+                  <li class="tag"><span class="placeholder">[DBMS / Operating Systems]</span></li>
+                </ul>
+              </div>
+            </section>
+
+            <!-- 7. Certifications -->
+            <section class="resume-section" aria-labelledby="certifications-heading">
+              <h2 id="certifications-heading">Certifications</h2>
+              <ul class="entry-list">
+                <li>
+                  <strong><span class="placeholder">[Certification 1 Title]</span></strong><br>
+                  <span class="entry-meta"><span class="placeholder">[Issuing Organization, Month YYYY]</span></span>
+                </li>
+                <li>
+                  <strong><span class="placeholder">[Certification 2 Title]</span></strong><br>
+                  <span class="entry-meta"><span class="placeholder">[Issuing Organization, Month YYYY]</span></span>
+                </li>
+              </ul>
+            </section>
+
+            <!-- 9. Contact Information -->
+            <section class="resume-section" aria-labelledby="resume-contact-heading">
+              <h2 id="resume-contact-heading">Contact Information</h2>
+              <ul class="entry-list">
+                <li>Email: <span class="placeholder">[your.email@example.com]</span></li>
+                <li>Phone: <span class="placeholder">[+91-00000-00000]</span></li>
+                <li>GitHub: <span class="placeholder">[https://github.com/your-username]</span></li>
+                <li>LinkedIn: <span class="placeholder">[https://linkedin.com/in/your-profile]</span></li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <span class="placeholder">[Your Full Name]</span>. Built with semantic HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="#main-content">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

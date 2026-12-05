@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bio-data | [Your Full Name] — Computer Science Engineering Student</title>
+  <meta name="description" content="Structured personal bio-data, educational background, languages known, hobbies, contact details, and formal declaration.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">YN</span>
+        <span>[Your Full Name]</span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html" aria-current="page">Bio-data</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="container">
+      <div class="page-header no-print">
+        <div>
+          <h1>Personal Bio-data</h1>
+          <p>Standard structured bio-data for academic, internship, and official submissions.</p>
+        </div>
+        <div class="btn-group">
+          <button type="button" class="btn btn-primary js-print-btn">Print Bio-data</button>
+          <a href="resume.html" class="btn btn-secondary">View Resume</a>
+        </div>
+      </div>
+
+      <!-- Identity & Quick-Copy Bar -->
+      <section class="card biodata-identity" aria-label="Candidate summary">
+        <div class="biodata-profile">
+          <img src="assets/images/profile-placeholder.svg" alt="Portrait placeholder for [Your Full Name]" class="biodata-thumb" width="84" height="94">
+          <div>
+            <h2><span class="placeholder">[Your Full Name]</span></h2>
+            <p class="muted" style="margin-bottom: 0;">Computer Science Engineering Student &middot; <span class="placeholder">[Your City, Country]</span></p>
+          </div>
+        </div>
+
+        <div class="btn-group no-print">
+          <button type="button" class="btn btn-secondary btn-sm js-copy-btn" data-copy-label="Email" data-copy-value="[your.email@example.com]">Copy Email</button>
+          <button type="button" class="btn btn-secondary btn-sm js-copy-btn" data-copy-label="Phone" data-copy-value="[+91-00000-00000]">Copy Phone</button>
+        </div>
+      </section>
+      <p id="copy-status" class="live-banner is-success no-print" role="status" aria-live="polite" hidden></p>
+
+      <div class="biodata-stack">
+        <!-- Core Personal Details -->
+        <section class="card" aria-labelledby="personal-details-heading">
+          <h2 id="personal-details-heading">Personal Details</h2>
+          <table class="data-table key-value-table">
+            <tbody>
+              <tr>
+                <th scope="row">Full Name</th>
+                <td><span class="placeholder">[Your Full Name]</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Date of Birth</th>
+                <td><span class="placeholder">[DD Month YYYY]</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Gender</th>
+                <td><span class="placeholder">[Your Gender]</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Nationality</th>
+                <td><span class="placeholder">[Your Nationality]</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Father's / Guardian's Name</th>
+                <td><span class="placeholder">[Father's or Guardian's Full Name]</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Mother's Name</th>
+                <td><span class="placeholder">[Mother's Full Name]</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Marital Status</th>
+                <td><span class="placeholder">[Single / Marital Status]</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Permanent Address</th>
+                <td><span class="placeholder">[House/Street, City, State, PIN/Postal Code, Country]</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Languages Known -->
+        <section class="card" aria-labelledby="languages-heading">
+          <h2 id="languages-heading">Languages Known</h2>
+          <table class="data-table responsive-table">
+            <thead>
+              <tr>
+                <th scope="col">Language</th>
+                <th scope="col">Proficiency (Read / Write / Speak)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="placeholder">[Language 1, e.g., English]</span></td>
+                <td><span class="placeholder">[Read, Write, Speak — Fluent / Native]</span></td>
+              </tr>
+              <tr>
+                <td><span class="placeholder">[Language 2]</span></td>
+                <td><span class="placeholder">[Read, Write, Speak]</span></td>
+              </tr>
+              <tr>
+                <td><span class="placeholder">[Language 3 (optional)]</span></td>
+                <td><span class="placeholder">[Speak / Conversational]</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Educational Background -->
+        <section class="card" aria-labelledby="edu-bg-heading">
+          <h2 id="edu-bg-heading">Educational Background</h2>
+          <table class="data-table responsive-table">
+            <thead>
+              <tr>
+                <th scope="col">Qualification</th>
+                <th scope="col">Institution / Board</th>
+                <th scope="col">Year</th>
+                <th scope="col">Score / CGPA</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="placeholder">[B.Tech / B.E. (CSE)]</span></td>
+                <td><span class="placeholder">[College &amp; University Name]</span></td>
+                <td><span class="placeholder">[20XX – 20XX]</span></td>
+                <td><span class="placeholder">[CGPA / %]</span></td>
+              </tr>
+              <tr>
+                <td><span class="placeholder">[Class XII (10+2)]</span></td>
+                <td><span class="placeholder">[School &amp; Board Name]</span></td>
+                <td><span class="placeholder">[20XX]</span></td>
+                <td><span class="placeholder">[Percentage]</span></td>
+              </tr>
+              <tr>
+                <td><span class="placeholder">[Class X (Matriculation)]</span></td>
+                <td><span class="placeholder">[School &amp; Board Name]</span></td>
+                <td><span class="placeholder">[20XX]</span></td>
+                <td><span class="placeholder">[Percentage]</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Hobbies & Interests -->
+        <section class="card" aria-labelledby="hobbies-heading">
+          <h2 id="hobbies-heading">Hobbies and Interests</h2>
+          <ul class="entry-list">
+            <li><span class="placeholder">[Hobby / Interest 1: e.g., Building small web utilities or open-source reading]</span></li>
+            <li><span class="placeholder">[Hobby / Interest 2: e.g., Competitive programming / chess / photography]</span></li>
+            <li><span class="placeholder">[Hobby / Interest 3: e.g., Sports, music, or volunteering]</span></li>
+          </ul>
+        </section>
+
+        <!-- Contact Information -->
+        <section class="card" aria-labelledby="biodata-contact-heading">
+          <h2 id="biodata-contact-heading">Contact Information</h2>
+          <table class="data-table key-value-table">
+            <tbody>
+              <tr>
+                <th scope="row">Email Address</th>
+                <td><span class="placeholder">[your.email@example.com]</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Phone Number</th>
+                <td><span class="placeholder">[+91-00000-00000]</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Current / Correspondence Address</th>
+                <td><span class="placeholder">[Current Address or "Same as Permanent Address"]</span></td>
+              </tr>
+              <tr>
+                <th scope="row">GitHub / LinkedIn</th>
+                <td>
+                  <span class="placeholder">[https://github.com/your-username]</span> &middot;
+                  <span class="placeholder">[https://linkedin.com/in/your-profile]</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Declaration -->
+        <section class="declaration-box" aria-labelledby="declaration-heading">
+          <h2 id="declaration-heading">Declaration</h2>
+          <p>
+            I hereby declare that all the personal, academic, and technical information furnished above is true, complete, and correct to the best of my knowledge and belief.
+          </p>
+          <div class="declaration-signoff">
+            <div>
+              <p style="margin-bottom: 0.25rem;"><strong>Place:</strong> <span class="placeholder">[Your City]</span></p>
+              <p style="margin-bottom: 0;"><strong>Date:</strong> <span class="placeholder">[DD/MM/YYYY]</span></p>
+            </div>
+            <div>
+              <p style="margin-bottom: 0;"><strong>Signature:</strong> <span class="placeholder">[Your Full Name]</span></p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <span class="placeholder">[Your Full Name]</span>. Built with semantic HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="#main-content">Back to top</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
