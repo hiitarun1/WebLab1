@@ -1,10 +1,11 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Resume | [Your Full Name] — Computer Science Engineering Student</title>
-  <meta name="description" content="Structured academic and technical resume for a Computer Science Engineering student, formatted for screen and PDF printing.">
+  <title>Resume</title>
+  <meta name="description" content="Academic and technical resume of Tarun Kant, Computer Science Engineering student and backend developer.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,8 +22,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <span class="brand-mark" aria-hidden="true">YN</span>
-        <span>[Your Full Name]</span>
+        <span class="brand-mark" aria-hidden="true">TK</span>
+        <span>TARUN KANT</span>
       </a>
 
       <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">
@@ -33,7 +34,7 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="resume.html" aria-current="page">Resume</a></li>
-          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="biodata.html">About Me</a></li>
         </ul>
       </nav>
     </div>
@@ -41,131 +42,140 @@
 
   <main id="main-content" tabindex="-1">
     <div class="container">
-      <!-- Page Action Bar (hidden when printing) -->
+
       <div class="page-header no-print">
         <div>
-          <h1>Curriculum Vitae / Resume</h1>
-          <p>Replace bracketed placeholders with your verified academic and project details.</p>
+          <h1>Resume</h1>
+          <p>A concise overview of my education, backend development skills, projects, and technical contributions.</p>
         </div>
         <div class="btn-group">
           <button type="button" class="btn btn-primary js-print-btn">Print / Download PDF</button>
-          <a href="biodata.html" class="btn btn-secondary">View Bio-data</a>
+          <a href="biodata.html" class="btn btn-secondary">View About Me</a>
         </div>
       </div>
 
-      <!-- Printable Resume Sheet -->
       <article class="resume-sheet" aria-label="Resume document">
         <header class="resume-top">
-          <p class="resume-name"><span class="placeholder">[Your Full Name]</span></p>
+          <p class="resume-name">Tarun Kant</p>
           <p class="muted">
-            <span class="placeholder">[B.Tech / B.E. Computer Science Engineering Student]</span> &middot;
-            <span class="placeholder">[Target Role, e.g., Software Engineering Intern]</span>
+            Computer Science Engineering Student · Backend Developer
           </p>
+
           <ul class="resume-contact-row" aria-label="Resume contact summary">
-            <li>Email: <span class="placeholder">[your.email@example.com]</span></li>
-            <li>Phone: <span class="placeholder">[+91-00000-00000]</span></li>
-            <li>Location: <span class="placeholder">[City, State]</span></li>
-            <li>GitHub: <span class="placeholder">[github.com/your-username]</span></li>
-            <li>LinkedIn: <span class="placeholder">[linkedin.com/in/your-profile]</span></li>
+            <li>Email: <a href="mailto:ktarunkushwaha@gmail.com">ktarunkushwaha@gmail.com</a></li>
+            <li>Phone: <a href="tel:+918009362990">+91 8009362990</a></li>
+            <li>Location: Bengaluru, Karnataka, India</li>
+            <li>GitHub: <a href="https://github.com/hiitarun1" target="_blank" rel="noopener">github.com/hiitarun1</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/tarun-kant-818745323" target="_blank" rel="noopener">LinkedIn Profile</a></li>
           </ul>
         </header>
 
-        <!-- 1. Professional Summary / Career Objective -->
         <section class="resume-section" aria-labelledby="summary-heading">
           <h2 id="summary-heading">Professional Summary / Career Objective</h2>
           <p>
-            <span class="placeholder">[Write 2–4 concise lines summarizing your Computer Science Engineering background, strongest technical areas, and the internship or entry-level engineering role you are targeting.]</span>
+            Third-year Computer Science Engineering student at Bangalore Institute of Technology with a strong interest in backend development and software engineering. Experienced in building RESTful APIs and microservices using Java and Spring Boot, with hands-on work in Spring Security, PostgreSQL, Redis, and Spring Cloud. Interested in backend engineering opportunities where I can build reliable, scalable applications and continue strengthening my problem-solving skills.
           </p>
         </section>
 
         <div class="resume-columns">
-          <!-- Left Primary Column: Projects, Internships, Achievements -->
+
           <div>
-            <!-- 5. Projects -->
             <section class="resume-section" aria-labelledby="projects-heading">
               <h2 id="projects-heading">Projects</h2>
 
               <article class="entry-item">
                 <div class="entry-header">
-                  <h3><span class="placeholder">[Project 1 Title]</span></h3>
-                  <span class="entry-meta"><span class="placeholder">[Month YYYY – Month YYYY]</span></span>
+                  <h3>Movie Catalog – Backend Application</h3>
+                  <span class="entry-meta">Personal Project</span>
                 </div>
-                <p class="entry-meta">Tech Stack: <span class="placeholder">[Technologies Used, e.g., HTML5, CSS3, JavaScript]</span></p>
+                <p class="entry-meta">Tech Stack: Java 17, Spring Boot, Spring Security, PostgreSQL, Redis, WebClient, JUnit 5, Mockito</p>
                 <ul class="entry-list">
-                  <li><span class="placeholder">[Describe what problem the project solves and what you built.]</span></li>
-                  <li><span class="placeholder">[Mention a concrete technical implementation detail or measurable outcome.]</span></li>
+                  <li>Built a RESTful backend for a movie catalog with relational entity mapping, pagination, composite keys, and dynamic multi-criteria filtering.</li>
+                  <li>Implemented JWT authentication and role-based access control across 35+ endpoints; integrated Redis caching and asynchronous TMDB metadata retrieval.</li>
                 </ul>
                 <button type="button" class="toggle-details-btn" aria-expanded="false" aria-controls="proj-1-details">Show project details</button>
                 <div id="proj-1-details" class="project-details" hidden>
-                  <p><strong>Your Role &amp; Architecture Notes:</strong> <span class="placeholder">[Add architecture summary, repository link, or live demo URL.]</span></p>
+                  <p><strong>Architecture Notes:</strong> Added SMTP email notifications, OpenAPI 3.0 documentation, and 44 unit tests using JUnit 5 and Mockito.</p>
                 </div>
               </article>
 
               <article class="entry-item">
                 <div class="entry-header">
-                  <h3><span class="placeholder">[Project 2 Title]</span></h3>
-                  <span class="entry-meta"><span class="placeholder">[Month YYYY – Month YYYY]</span></span>
+                  <h3>Quiz Microservice</h3>
+                  <span class="entry-meta">Personal Project</span>
                 </div>
-                <p class="entry-meta">Tech Stack: <span class="placeholder">[Technologies Used]</span></p>
+                <p class="entry-meta">Tech Stack: Java 17, Spring Boot, Spring Cloud, Spring Cloud Gateway, Eureka, OpenFeign, PostgreSQL, Hibernate/JPA</p>
                 <ul class="entry-list">
-                  <li><span class="placeholder">[Describe the project scope and your individual contribution.]</span></li>
-                  <li><span class="placeholder">[Mention testing, performance, or usability highlights.]</span></li>
+                  <li>Developed a distributed quiz backend consisting of an API Gateway, Eureka Discovery Server, Quiz Service, and Question Service.</li>
+                  <li>Implemented service-to-service communication with OpenFeign, service discovery, centralized routing, and database-per-service architecture.</li>
                 </ul>
                 <button type="button" class="toggle-details-btn" aria-expanded="false" aria-controls="proj-2-details">Show project details</button>
                 <div id="proj-2-details" class="project-details" hidden>
-                  <p><strong>Your Role &amp; Architecture Notes:</strong> <span class="placeholder">[Add key lessons learned, repository link, or live demo URL.]</span></p>
+                  <p><strong>Architecture Notes:</strong> Implemented randomized question selection and quiz generation using PostgreSQL, Hibernate/JPA, and native SQL queries.</p>
                 </div>
               </article>
             </section>
 
-            <!-- 6. Internships / Experience -->
             <section class="resume-section" aria-labelledby="experience-heading">
               <h2 id="experience-heading">Internships / Experience</h2>
 
               <article class="entry-item">
                 <div class="entry-header">
-                  <h3><span class="placeholder">[Internship / Role Title or Academic Lab Experience]</span></h3>
-                  <span class="entry-meta"><time datetime="2026"><span class="placeholder">[Start Date – End Date]</span></time></span>
+                  <h3>Technical Lead – AWS Cloud Club, BIT</h3>
+                  <span class="entry-meta">April 2025 – Present</span>
                 </div>
-                <p class="entry-meta"><span class="placeholder">[Organization / Company Name, Location or Remote]</span></p>
+                <p class="entry-meta">Bangalore Institute of Technology, Bengaluru</p>
                 <ul class="entry-list">
-                  <li><span class="placeholder">[Summarize responsibilities, tools used, and contributions. If you have no prior internship yet, replace this section with relevant college club, hackathon, or lab roles.]</span></li>
-                  <li><span class="placeholder">[Add a second bullet point highlighting collaboration or results.]</span></li>
+                  <li>Organized and led 3+ technical events focused on AWS, cloud computing, and emerging cloud technologies.</li>
+                  <li>Designed and managed technical infrastructure for hands-on AWS workshops and AWS Community Day, supporting 250+ attendees.</li>
+                </ul>
+              </article>
+
+              <article class="entry-item">
+                <div class="entry-header">
+                  <h3>Open Source Contributor – GirlScript Summer of Code</h3>
+                  <span class="entry-meta">August 2025 – October 2025</span>
+                </div>
+                <ul class="entry-list">
+                  <li>Submitted 40+ pull requests across open-source repositories, contributing to project development and maintenance.</li>
+                  <li>Improved user interface components using HTML and CSS; ranked among the top 3.3% of contributors.</li>
+                </ul>
+              </article>
+
+              <article class="entry-item">
+                <div class="entry-header">
+                  <h3>Open Source Contributor – Hacktoberfest</h3>
+                  <span class="entry-meta">October 2025</span>
+                </div>
+                <ul class="entry-list">
+                  <li>Contributed 6+ successfully merged pull requests across multiple open-source repositories.</li>
+                  <li>Resolved bugs and implemented UI enhancements to improve application functionality and user experience.</li>
                 </ul>
               </article>
             </section>
 
-            <!-- 8. Achievements -->
             <section class="resume-section" aria-labelledby="achievements-heading">
               <h2 id="achievements-heading">Achievements</h2>
               <ul class="entry-list">
-                <li><span class="placeholder">[Achievement 1: e.g., Hackathon placement, scholarship, or academic rank with year]</span></li>
-                <li><span class="placeholder">[Achievement 2: e.g., Coding contest rank, publication, or departmental merit]</span></li>
-                <li><span class="placeholder">[Achievement 3: e.g., Leadership or technical event organization role]</span></li>
+                <li>Solved 500+ coding problems across LeetCode, GeeksforGeeks, and Coding Ninjas.</li>
+                <li>Ranked among the top 3.3% of GirlScript Summer of Code contributors, with 44 merged pull requests.</li>
+                <li>Shortlisted in the college-level selection round of Smart India Hackathon.</li>
+                <li>Selected among 100+ teams to represent the college at the SAP Hackathon State Round.</li>
               </ul>
             </section>
           </div>
 
-          <!-- Right Secondary Column: Education, Skills, Languages, Certifications, Contact -->
           <div>
-            <!-- 2. Education -->
             <section class="resume-section" aria-labelledby="education-heading">
               <h2 id="education-heading">Education</h2>
 
               <article class="entry-item">
-                <h3><span class="placeholder">[B.Tech / B.E. in Computer Science Engineering]</span></h3>
-                <p class="entry-meta"><span class="placeholder">[Your University / College Name]</span></p>
-                <p class="entry-meta"><span class="placeholder">[20XX – 20XX]</span> &middot; <span class="placeholder">[CGPA: X.XX / 10]</span></p>
-              </article>
-
-              <article class="entry-item">
-                <h3><span class="placeholder">[Class XII / Senior Secondary]</span></h3>
-                <p class="entry-meta"><span class="placeholder">[School Name &amp; Board]</span></p>
-                <p class="entry-meta"><span class="placeholder">[Year]</span> &middot; <span class="placeholder">[Percentage: XX%]</span></p>
+                <h3>B.E. in Computer Science Engineering</h3>
+                <p class="entry-meta">Bangalore Institute of Technology, Bengaluru</p>
+                <p class="entry-meta">2024 – 2028 (Expected) · CGPA: 9.50 / 10</p>
               </article>
             </section>
 
-            <!-- 3 & 4. Technical Skills & Programming Languages (Filterable with jQuery) -->
             <section class="resume-section" aria-labelledby="skills-heading">
               <h2 id="skills-heading">Technical Skills &amp; Programming Languages</h2>
 
@@ -175,61 +185,73 @@
                 <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web &amp; Tools</button>
                 <button type="button" class="filter-btn" data-filter="core" aria-pressed="false">Core CS</button>
               </div>
+
               <p id="skills-status" class="sr-only" aria-live="polite"></p>
 
               <div class="skill-group" data-category="languages">
                 <h3 class="skill-group-title">Programming Languages</h3>
                 <ul class="tag-list">
-                  <li class="tag"><span class="placeholder">[Language 1, e.g., C / C++]</span></li>
-                  <li class="tag"><span class="placeholder">[Language 2, e.g., Python]</span></li>
-                  <li class="tag"><span class="placeholder">[Language 3, e.g., Java]</span></li>
-                  <li class="tag"><span class="placeholder">[Language 4, e.g., JavaScript]</span></li>
+                  <li class="tag">Java</li>
+                  <li class="tag">SQL</li>
+                  <li class="tag">JavaScript (Basics)</li>
+                  <li class="tag">Python (Basics)</li>
                 </ul>
               </div>
 
               <div class="skill-group" data-category="web">
-                <h3 class="skill-group-title">Technical Skills (Web, Databases &amp; Tools)</h3>
+                <h3 class="skill-group-title">Backend, Web, Databases &amp; Tools</h3>
                 <ul class="tag-list">
-                  <li class="tag"><span class="placeholder">[HTML5 &amp; CSS3]</span></li>
-                  <li class="tag"><span class="placeholder">[jQuery]</span></li>
-                  <li class="tag"><span class="placeholder">[Git &amp; GitHub]</span></li>
-                  <li class="tag"><span class="placeholder">[SQL / Database Tool]</span></li>
+                  <li class="tag">Spring Boot &amp; Spring Framework</li>
+                  <li class="tag">Spring Security</li>
+                  <li class="tag">Spring Data JPA</li>
+                  <li class="tag">Hibernate &amp; JDBC</li>
+                  <li class="tag">Spring Cloud</li>
+                  <li class="tag">Redis</li>
+                  <li class="tag">REST APIs &amp; Microservices</li>
+                  <li class="tag">HTML5 &amp; CSS3</li>
+                  <li class="tag">PostgreSQL &amp; MySQL</li>
+                  <li class="tag">Git &amp; GitHub</li>
+                  <li class="tag">Maven &amp; Postman</li>
+                  <li class="tag">IntelliJ IDEA &amp; VS Code</li>
                 </ul>
               </div>
 
               <div class="skill-group" data-category="core">
                 <h3 class="skill-group-title">Core Computer Science</h3>
                 <ul class="tag-list">
-                  <li class="tag"><span class="placeholder">[Data Structures &amp; Algorithms]</span></li>
-                  <li class="tag"><span class="placeholder">[Object-Oriented Programming]</span></li>
-                  <li class="tag"><span class="placeholder">[DBMS / Operating Systems]</span></li>
+                  <li class="tag">Data Structures &amp; Algorithms</li>
+                  <li class="tag">Object-Oriented Programming</li>
+                  <li class="tag">Database Management Systems</li>
+                  <li class="tag">Operating Systems</li>
                 </ul>
               </div>
             </section>
 
-            <!-- 7. Certifications -->
             <section class="resume-section" aria-labelledby="certifications-heading">
               <h2 id="certifications-heading">Certifications</h2>
               <ul class="entry-list">
                 <li>
-                  <strong><span class="placeholder">[Certification 1 Title]</span></strong><br>
-                  <span class="entry-meta"><span class="placeholder">[Issuing Organization, Month YYYY]</span></span>
+                  <strong>Postman API Fundamentals</strong><br>
+                  <span class="entry-meta">Postman</span>
                 </li>
                 <li>
-                  <strong><span class="placeholder">[Certification 2 Title]</span></strong><br>
-                  <span class="entry-meta"><span class="placeholder">[Issuing Organization, Month YYYY]</span></span>
+                  <strong>Web Development Fundamentals</strong><br>
+                  <span class="entry-meta">Issuing organization not specified</span>
+                </li>
+                <li>
+                  <strong>Amazon S3 Class Deepdive</strong><br>
+                  <span class="entry-meta">Amazon Web Services (AWS)</span>
                 </li>
               </ul>
             </section>
 
-            <!-- 9. Contact Information -->
             <section class="resume-section" aria-labelledby="resume-contact-heading">
               <h2 id="resume-contact-heading">Contact Information</h2>
               <ul class="entry-list">
-                <li>Email: <span class="placeholder">[your.email@example.com]</span></li>
-                <li>Phone: <span class="placeholder">[+91-00000-00000]</span></li>
-                <li>GitHub: <span class="placeholder">[https://github.com/your-username]</span></li>
-                <li>LinkedIn: <span class="placeholder">[https://linkedin.com/in/your-profile]</span></li>
+                <li>Email: <a href="mailto:ktarunkushwaha@gmail.com">ktarunkushwaha@gmail.com</a></li>
+                <li>Phone: <a href="tel:+918009362990">+91 8009362990</a></li>
+                <li>GitHub: <a href="https://github.com/hiitarun1" target="_blank" rel="noopener">github.com/hiitarun1</a></li>
+                <li>LinkedIn: <a href="https://www.linkedin.com/in/tarun-kant-818745323" target="_blank" rel="noopener">LinkedIn Profile</a></li>
               </ul>
             </section>
           </div>
@@ -240,11 +262,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; 2026 <span class="placeholder">[Your Full Name]</span>. Built with semantic HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <p>&copy; 2026 Tarun Kant. Built with semantic HTML5, CSS3, JavaScript &amp; jQuery.</p>
       <ul class="footer-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="resume.html">Resume</a></li>
-        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="biodata.html">About Me</a></li>
         <li><a href="#main-content">Back to top</a></li>
       </ul>
     </div>
